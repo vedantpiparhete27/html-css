@@ -1,0 +1,8 @@
+.myh1{
+    color: red !important;
+}
+
+table,th,td{
+    border: 1px solid black;
+    border-collapse: collapse;
+}

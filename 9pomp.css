@@ -1,0 +1,30 @@
+body{
+    background-color: rgb(245, 241, 234);
+    padding: 15%;
+}
+.header{
+    display: flex;
+}
+.mainhero{
+    display: flex;
+}
+.h2-right{
+    width: 200px;
+    height: 300px;
+    margin-left: 400px;
+}
+.h1-left{
+    font-size: 20px;
+}
+.data{
+    display: flex;
+    justify-content: space-between;
+
+}
+.footer{
+    background-color: black;
+    color: white;
+    padding: 3%;
+    font-size: 20px;
+    border-radius: 2%;
+}
